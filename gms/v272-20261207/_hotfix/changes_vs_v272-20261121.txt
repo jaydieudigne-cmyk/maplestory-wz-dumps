@@ -1,0 +1,846 @@
+Counter({'CHANGED': 208, 'NEW NODE': 49, 'NEW IMG': 11})
+CHANGED 1    Etc\GMSSeasonalWorldInfo.img\Quest
+      1446: None -> 7707
+CHANGED 55   Skill\800131.img\skill\80013178\common
+      attackInfo/10112/damage: '3712+138*x' -> '2597+97*x'
+      attackInfo/1112/damage: '4814+198*x' -> '3368+139*x'
+      attackInfo/112/damage: '4282+178*x' -> '2996+125*x'
+      attackInfo/1212/damage: '3120+118*x' -> '2182+83*x'
+      attackInfo/122/damage: '4716+198*x' -> '3299+139*x'
+      attackInfo/1312/damage: '3278+138*x' -> '2293+97*x'
+CHANGED 55   Skill\800131.img\skill\80013176\common
+      attackInfo/10112/damage: '3382+162*x' -> '2369+113*x'
+      attackInfo/1112/damage: '4384+224*x' -> '3068+157*x'
+      attackInfo/112/damage: '3890+204*x' -> '2722+143*x'
+      attackInfo/1212/damage: '2798+144*x' -> '1958+101*x'
+      attackInfo/122/damage: '4300+224*x' -> '3009+157*x'
+      attackInfo/1312/damage: '3054+142*x' -> '2140+99*x'
+CHANGED 55   Skill\800131.img\skill\80013175\common
+      attackInfo/10112/damage: '848+154*x' -> '593+108*x'
+      attackInfo/1112/damage: '1050+218*x' -> '734+153*x'
+      attackInfo/112/damage: '962+196*x' -> '674+137*x'
+      attackInfo/1212/damage: '696+132*x' -> '488+92*x'
+      attackInfo/122/damage: '1028+218*x' -> '718+153*x'
+      attackInfo/1312/damage: '716+154*x' -> '501+108*x'
+CHANGED 1    Skill\800131.img\skill\80013174\common
+      mpCon: '650' -> None
+CHANGED 163  Skill\800131.img\skill\80013171\common
+      attackInfo/10112/damage: '3720+150*x' -> '2604+105*x'
+      attackInfo/10112/dummyStr2: '3720+150*x' -> '2604+105*x'
+      attackInfo/10112/dummyStr5: '3720+150*x' -> '2604+105*x'
+      attackInfo/1112/damage: '4870+200*x' -> '3409+140*x'
+      attackInfo/1112/dummyStr2: '4870+200*x' -> '3409+140*x'
+      attackInfo/1112/dummyStr5: '4870+200*x' -> '3409+140*x'
+CHANGED 55   Skill\800131.img\skill\80013170\common
+      attackInfo/10112/damage: '3752+140*x' -> '2626+98*x'
+      attackInfo/1112/damage: '4868+200*x' -> '3408+140*x'
+      attackInfo/112/damage: '4330+180*x' -> '3031+126*x'
+      attackInfo/1212/damage: '3152+120*x' -> '2206+84*x'
+      attackInfo/122/damage: '4768+200*x' -> '3338+140*x'
+      attackInfo/1312/damage: '3312+140*x' -> '2318+98*x'
+CHANGED 1    String\Skill.img\80013178\h
+      : 'MP Cost: #mpCon, Max Key-down Duration: #t sec\\nMax Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount\\nDamage taken while the skill key is held, including attacks that deal damage in pr
+CHANGED 1    String\Skill.img\80013176\h
+      : 'MP Cost: #mpCon, Summons Sirius as a wolf that deals #damage% damage to up to #mobCount enemies #attackCount times for #time sec.\\nIncreases Ignore Defense by #indieIgnoreMobpdpR% for #x sec.\\nCooldown: #coolt
+CHANGED 1    String\Skill.img\80013175\h
+      : 'MP Cost: #mpCon. Summons Paeon in front of you. Paeon Activations: #w, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Duration: #v sec, Cooldown: #cooltime sec' -> 'Summons Paeon 
+CHANGED 1    String\Skill.img\80013174\h
+      : 'MP Cost: #mpCon, all attacks are critical for #time sec, Critical Damage: +#indieCD%\\n#cCooldown: #cooltime sec' -> 'All attacks are critical for #time sec, Critical Damage: +#indieCD%\\n#cCooldown: #cooltime s
+CHANGED 1    String\Skill.img\80013171\h
+      : 'MP Cost: #mpCon, Haku Awakening Duration: #time sec., Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Light Shockwave Max Enemies Hit: #dummyStr, Damage: #dummyStr2%, Number of Att
+CHANGED 1    String\Skill.img\80013170\h
+      : 'MP Cost: #mpCon\\nMax Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #dummyStr, invincible for a short period\\nCooldown: #cooltime sec.' -> 'Max Enemies Hit: #mobCount, Dama
+CHANGED 12   Character\Cape\01104077.img\info
+      icon/_hash: None -> '1fbe6f3008e3c8701f9ae76e65c511991e63762b3ead4297c09fe046aaebff4c'
+      icon/_outlink: 'Character/Cape/_Canvas/01104077.img/info/icon' -> None
+      iconRaw/_hash: None -> '45817df46bf3ff3b3116d21e4d77ca4168fa4fcd5d8d151db268ca44db67b824'
+      iconRaw/_outlink: 'Character/Cape/_Canvas/01104077.img/info/iconRaw' -> None
+      incDEX: 1 -> None
+      incINT: 1 -> None
+CHANGED 12   Character\Longcoat\01054771.img\info
+      icon/_hash: None -> '518891ee46bf299fd37a906887d110fe084bd338cc9aeeac8ef2a0df91da1a29'
+      icon/_outlink: 'Character/Longcoat/_Canvas/01054771.img/info/icon' -> None
+      iconRaw/_hash: None -> 'd6af36c6788a30dd8bf1a8ac4f22c800ce56b089591fa4f0b2077537553b2a06'
+      iconRaw/_outlink: 'Character/Longcoat/_Canvas/01054771.img/info/iconRaw' -> None
+      incDEX: 1 -> None
+      incINT: 1 -> None
+CHANGED 12   Character\Cap\01007238.img\info
+      icon/_hash: None -> '6c81d44af923084b19e286ee2369fbaf17459957d63f71d0e70cc7c2b3f0fbf8'
+      icon/_outlink: 'Character/Cap/_Canvas/01007238.img/info/icon' -> None
+      iconRaw/_hash: None -> '56d5a95216a237ae1f3c0fd2f353eddf3093e3340aa471a2dcfe4bc70e95d2a9'
+      iconRaw/_outlink: 'Character/Cap/_Canvas/01007238.img/info/iconRaw' -> None
+      incDEX: 1 -> None
+      incINT: 1 -> None
+CHANGED 12   Character\Longcoat\01054772.img\info
+      icon/_hash: None -> '1251b9cbaab561c1185d33126907d943e73cc8f7145970bcdc0bb082fc772d91'
+      icon/_outlink: 'Character/Longcoat/_Canvas/01054772.img/info/icon' -> None
+      iconRaw/_hash: None -> '24503a66693f285507b37d8b711eafd6d52169787c4caf88290453c8b9860316'
+      iconRaw/_outlink: 'Character/Longcoat/_Canvas/01054772.img/info/iconRaw' -> None
+      incDEX: 1 -> None
+      incINT: 1 -> None
+CHANGED 12   Character\Shoes\01074401.img\info
+      icon/_hash: None -> '461ece68bcb6988c0c35113a6873c1afc64fff7b4b3f4557ae30ea29c922da3f'
+      icon/_outlink: 'Character/Shoes/_Canvas/01074401.img/info/icon' -> None
+      iconRaw/_hash: None -> '187e9e86ea327bcd13fca56237b2b2d73d1dc7e693aa42aec6b0664724c04e58'
+      iconRaw/_outlink: 'Character/Shoes/_Canvas/01074401.img/info/iconRaw' -> None
+      incDEX: 1 -> None
+      incINT: 1 -> None
+CHANGED 12   Character\Weapon\01703938.img\info
+      icon/_hash: None -> '414962eb1c60befb27c94ccd237780d066317dccc836bc90a66f1a3baf82330d'
+      icon/_outlink: 'Character/Weapon/_Canvas/01703938.img/info/icon' -> None
+      iconRaw/_hash: None -> '047efff5a804ad018ab31029cb827e64d80a947c89705fd909d254bf667f2240'
+      iconRaw/_outlink: 'Character/Weapon/_Canvas/01703938.img/info/iconRaw' -> None
+      incDEX: 1 -> None
+      incINT: 1 -> None
+NEW IMG      UI\UIQuanahDungeon.img\quanah\selectCode\slotLabel\max\label:max2\wndZ
+NEW IMG      UI\UIQuanahDungeon.img\quanah\selectCode\slotLabel\max\label:max1\wndZ
+NEW IMG      UI\UIQuanahDungeon.img\quanah\selectCode\slotLabel\max\label:max0\wndZ
+NEW IMG      UI\UISkill.img\skill\main\skillList\skillPoint\hyperZero\zeroDisabledToolTip
+CHANGED 1    String\Skill.img\80013313\h
+      : 'On this floor, Item Drop Rate: +5%, EXP Obtained: +#indieExp%' -> 'On this floor, Item Drop Rate: +#dropR%, EXP Obtained: +#expR%'
+CHANGED 2    String\Consume.img\2830103
+      desc: 'Maple Gift' -> 'Double-click to obtain a #cHolo Lil Kroma pet# and #cSol Erda x5#. \\n\\n#cItems purchased from the Maple Point Shop will not transfer when leaping.#\\n\\n#cExpires: 3/9/2027 (Tue) 11:59 PM U
+      name: 'Maple Gift' -> 'Holo Lil Kroma Pet Coupon'
+CHANGED 11   Item\Consume\0283.img\02830103\info
+      accountSharable: 1 -> None
+      icon/_hash: None -> '78f3bb3a1180bce849a5633621cc1548b180dd665968f26e75133ec8cc2053de'
+      icon/_outlink: 'Item/Consume/_Canvas/0243.img/02431946/info/icon' -> None
+      icon/origin/_y: 29 -> 28
+      icon/z: None -> 0
+      iconRaw/_hash: None -> 'ee3933915db5842bc62bbfa47e3a827d7204558daf9603e0e318af3acb4403e2'
+CHANGED 54   Skill\800131.img\skill\80013177\common\attackInfo
+      10112/damage: '3382+162*x' -> '2369+113*x'
+      1112/damage: '4384+224*x' -> '3068+157*x'
+      112/damage: '3890+204*x' -> '2722+143*x'
+      1212/damage: '2798+144*x' -> '1958+101*x'
+      122/damage: '4300+224*x' -> '3009+157*x'
+      1312/damage: '3054+142*x' -> '2140+99*x'
+CHANGED 54   Skill\800131.img\skill\80013173\common\attackInfo
+      10112/damage: '3720+150*x' -> '2604+105*x'
+      1112/damage: '4870+200*x' -> '3409+140*x'
+      112/damage: '4390+170*x' -> '3073+119*x'
+      1212/damage: '3110+130*x' -> '2177+91*x'
+      122/damage: '4830+190*x' -> '3381+133*x'
+      1312/damage: '3370+130*x' -> '2359+91*x'
+CHANGED 54   Skill\800131.img\skill\80013172\common\attackInfo
+      10112/damage: '3720+150*x' -> '2604+105*x'
+      1112/damage: '4870+200*x' -> '3409+140*x'
+      112/damage: '4390+170*x' -> '3073+119*x'
+      1212/damage: '3110+130*x' -> '2177+91*x'
+      122/damage: '4830+190*x' -> '3381+133*x'
+      1312/damage: '3370+130*x' -> '2359+91*x'
+CHANGED 54   Skill\800130.img\skill\80013033\common\attackInfo
+      10112/damage: '1978+194*x' -> '1384+136*x'
+      1112/damage: '2584+256*x' -> '1809+179*x'
+      112/damage: '2326+228*x' -> '1627+160*x'
+      1212/damage: '1642+168*x' -> '1148+118*x'
+      122/damage: '2548+256*x' -> '1784+179*x'
+      1312/damage: '1778+176*x' -> '1245+123*x'
+CHANGED 54   Skill\800130.img\skill\80013032\common\attackInfo
+      10112/damage: '1862+114*x' -> '1303+80*x'
+      1112/damage: '2380+164*x' -> '1665+115*x'
+      112/damage: '2126+146*x' -> '1489+102*x'
+      1212/damage: '1550+98*x' -> '1083+69*x'
+      122/damage: '2330+164*x' -> '1630+115*x'
+      1312/damage: '1632+114*x' -> '1142+80*x'
+CHANGED 108  Skill\800130.img\skill\80013031\common\attackInfo
+      10112/d2: '1862+114*x' -> '1303+80*x'
+      10112/damage: '3642+244*x' -> '2549+171*x'
+      1112/d2: '2380+164*x' -> '1665+115*x'
+      1112/damage: '4750+326*x' -> '3326+228*x'
+      112/d2: '2126+146*x' -> '1489+102*x'
+      112/damage: '4306+278*x' -> '3012+195*x'
+CHANGED 54   Skill\800130.img\skill\80013025\common\attackInfo
+      10112/damage: '3002+150*x' -> '2101+105*x'
+      1112/damage: '3938+198*x' -> '2755+139*x'
+      112/damage: '3532+174*x' -> '2472+122*x'
+      1212/damage: '2526+126*x' -> '1769+88*x'
+      122/damage: '3892+194*x' -> '2724+136*x'
+      1312/damage: '2710+134*x' -> '1896+94*x'
+CHANGED 108  Skill\800130.img\skill\80013024\common\attackInfo
+      10112/d2: '3002+150*x' -> '2101+105*x'
+      10112/damage: '3002+150*x' -> '2101+105*x'
+      1112/d2: '3938+198*x' -> '2755+139*x'
+      1112/damage: '3938+198*x' -> '2755+139*x'
+      112/d2: '3532+174*x' -> '2472+122*x'
+      112/damage: '3532+174*x' -> '2472+122*x'
+CHANGED 54   Skill\800130.img\skill\80013023\common\attackInfo
+      10112/damage: '1422+144*x' -> '995+101*x'
+      1112/damage: '1842+192*x' -> '1291+134*x'
+      112/damage: '1694+162*x' -> '1187+113*x'
+      1212/damage: '1176+124*x' -> '823+87*x'
+      122/damage: '1854+182*x' -> '1299+127*x'
+      1312/damage: '1302+124*x' -> '911+87*x'
+CHANGED 108  Skill\800130.img\skill\80013022\common\attackInfo
+      10112/d2: '1422+144*x' -> '995+101*x'
+      10112/damage: '1422+144*x' -> '995+101*x'
+      1112/d2: '1842+192*x' -> '1291+134*x'
+      1112/damage: '1842+192*x' -> '1291+134*x'
+      112/d2: '1694+162*x' -> '1187+113*x'
+      112/damage: '1694+162*x' -> '1187+113*x'
+CHANGED 54   Skill\800130.img\skill\80013021\common\attackInfo
+      10112/damage: '1312+132*x' -> '920+92*x'
+      1112/damage: '1698+176*x' -> '1189+123*x'
+      112/damage: '1556+150*x' -> '1089+105*x'
+      1212/damage: '1084+114*x' -> '758+80*x'
+      122/damage: '1704+168*x' -> '1191+118*x'
+      1312/damage: '1198+114*x' -> '838+80*x'
+CHANGED 108  Skill\800130.img\skill\80013019\common\attackInfo
+      10112/d2: '1312+132*x' -> '920+92*x'
+      10112/d3: '1978+194*x' -> '1384+136*x'
+      1112/d2: '1698+176*x' -> '1189+123*x'
+      1112/d3: '2584+256*x' -> '1809+179*x'
+      112/d2: '1556+150*x' -> '1089+105*x'
+      112/d3: '2326+228*x' -> '1627+160*x'
+CHANGED 54   Skill\800130.img\skill\80013018\common\attackInfo
+      10112/damage: '1456+148*x' -> '1018+104*x'
+      1112/damage: '1892+196*x' -> '1325+137*x'
+      112/damage: '1736+166*x' -> '1216+116*x'
+      1212/damage: '1204+128*x' -> '841+90*x'
+      122/damage: '1902+186*x' -> '1332+130*x'
+      1312/damage: '1330+128*x' -> '929+90*x'
+CHANGED 54   Skill\800130.img\skill\80013017\common\attackInfo
+      10112/damage: '2214+136*x' -> '1551+95*x'
+      1112/damage: '2836+194*x' -> '1984+136*x'
+      112/damage: '2530+174*x' -> '1770+122*x'
+      1212/damage: '1848+116*x' -> '1294+81*x'
+      122/damage: '2780+194*x' -> '1945+136*x'
+      1312/damage: '1942+136*x' -> '1360+95*x'
+CHANGED 54   Skill\800130.img\skill\80013016\common\attackInfo
+      10112/damage: '2946+136*x' -> '2063+95*x'
+      1112/damage: '3796+196*x' -> '2658+137*x'
+      112/damage: '3390+176*x' -> '2374+123*x'
+      1212/damage: '2460+116*x' -> '1723+81*x'
+      122/damage: '3718+196*x' -> '2603+137*x'
+      1312/damage: '2594+136*x' -> '1817+95*x'
+CHANGED 54   Skill\800130.img\skill\80013015\common\attackInfo
+      10112/d2: '2946+136*x' -> '2063+95*x'
+      1112/d2: '3796+196*x' -> '2658+137*x'
+      112/d2: '3390+176*x' -> '2374+123*x'
+      1212/d2: '2460+116*x' -> '1723+81*x'
+      122/d2: '3718+196*x' -> '2603+137*x'
+      1312/d2: '2594+136*x' -> '1817+95*x'
+CHANGED 54   Skill\800130.img\skill\80013014\common\attackInfo
+      10112/damage: '804+144*x' -> '562+101*x'
+      1112/damage: '988+206*x' -> '692+144*x'
+      112/damage: '904+186*x' -> '633+130*x'
+      1212/damage: '658+124*x' -> '460+87*x'
+      122/damage: '968+206*x' -> '678+144*x'
+      1312/damage: '680+144*x' -> '476+101*x'
+CHANGED 54   Skill\800130.img\skill\80013013\common\attackInfo
+      10112/damage: '2922+136*x' -> '2046+95*x'
+      1112/damage: '3774+194*x' -> '2641+136*x'
+      112/damage: '3370+174*x' -> '2358+122*x'
+      1212/damage: '2440+116*x' -> '1709+81*x'
+      122/damage: '3696+194*x' -> '2586+136*x'
+      1312/damage: '2574+136*x' -> '1803+95*x'
+CHANGED 108  Skill\800130.img\skill\80013012\common\attackInfo
+      10112/damage: '1640+158*x' -> '1146+111*x'
+      10112/selfDestruction: '1640+158*x' -> '1146+111*x'
+      1112/damage: '2092+218*x' -> '1463+153*x'
+      1112/selfDestruction: '2092+218*x' -> '1463+153*x'
+      112/damage: '1874+198*x' -> '1310+139*x'
+      112/selfDestruction: '1874+198*x' -> '1310+139*x'
+CHANGED 162  Skill\800130.img\skill\80013011\common\attackInfo
+      10112/d2: '3678+136*x' -> '2576+95*x'
+      10112/d3: '3678+136*x' -> '2576+95*x'
+      10112/damage: '3678+136*x' -> '2576+95*x'
+      1112/d2: '4766+196*x' -> '3337+137*x'
+      1112/d3: '4766+196*x' -> '3337+137*x'
+      1112/damage: '4766+196*x' -> '3337+137*x'
+CHANGED 54   Skill\800130.img\skill\80013010\common\attackInfo
+      10112/damage: '3678+136*x' -> '2576+95*x'
+      1112/damage: '4766+196*x' -> '3337+137*x'
+      112/damage: '4240+176*x' -> '2969+123*x'
+      1212/damage: '3084+118*x' -> '2157+83*x'
+      122/damage: '4668+196*x' -> '3268+137*x'
+      1312/damage: '3248+136*x' -> '2274+95*x'
+CHANGED 162  Skill\800130.img\skill\80013009\common\attackInfo
+      10112/d2: '3678+136*x' -> '2576+95*x'
+      10112/d3: '3678+136*x' -> '2576+95*x'
+      10112/damage: '3678+136*x' -> '2576+95*x'
+      1112/d2: '4766+196*x' -> '3337+137*x'
+      1112/d3: '4766+196*x' -> '3337+137*x'
+      1112/damage: '4766+196*x' -> '3337+137*x'
+CHANGED 54   Skill\800130.img\skill\80013008\common\attackInfo
+      10112/damage: '1472+148*x' -> '1029+104*x'
+      1112/damage: '1892+196*x' -> '1325+137*x'
+      112/damage: '1720+172*x' -> '1206+120*x'
+      1212/damage: '1232+122*x' -> '864+85*x'
+      122/damage: '1868+196*x' -> '1308+137*x'
+      1312/damage: '1354+122*x' -> '949+85*x'
+CHANGED 54   Skill\800130.img\skill\80013007\common\attackInfo
+      10112/damage: '1472+148*x' -> '1029+104*x'
+      1112/damage: '1892+196*x' -> '1325+137*x'
+      112/damage: '1720+172*x' -> '1206+120*x'
+      1212/damage: '1232+122*x' -> '864+85*x'
+      122/damage: '1868+196*x' -> '1308+137*x'
+      1312/damage: '1354+122*x' -> '949+85*x'
+CHANGED 54   Skill\800130.img\skill\80013006\common\attackInfo
+      10112/damage: '1472+148*x' -> '1029+104*x'
+      1112/damage: '1892+196*x' -> '1325+137*x'
+      112/damage: '1720+172*x' -> '1206+120*x'
+      1212/damage: '1232+122*x' -> '864+85*x'
+      122/damage: '1868+196*x' -> '1308+137*x'
+      1312/damage: '1354+122*x' -> '949+85*x'
+CHANGED 54   Skill\800130.img\skill\80013005\common\attackInfo
+      10112/damage: '1472+148*x' -> '1029+104*x'
+      1112/damage: '1892+196*x' -> '1325+137*x'
+      112/damage: '1720+172*x' -> '1206+120*x'
+      1212/damage: '1232+122*x' -> '864+85*x'
+      122/damage: '1868+196*x' -> '1308+137*x'
+      1312/damage: '1354+122*x' -> '949+85*x'
+CHANGED 54   Skill\800130.img\skill\80013004\common\attackInfo
+      10112/damage: '1472+148*x' -> '1029+104*x'
+      1112/damage: '1892+196*x' -> '1325+137*x'
+      112/damage: '1720+172*x' -> '1206+120*x'
+      1212/damage: '1232+122*x' -> '864+85*x'
+      122/damage: '1868+196*x' -> '1308+137*x'
+      1312/damage: '1354+122*x' -> '949+85*x'
+CHANGED 324  Skill\800130.img\skill\80013003\common\attackInfo
+      10112/d2: '1472+148*x' -> '1029+104*x'
+      10112/d3: '1472+148*x' -> '1029+104*x'
+      10112/d4: '1472+148*x' -> '1029+104*x'
+      10112/d5: '1472+148*x' -> '1029+104*x'
+      10112/d6: '1472+148*x' -> '1029+104*x'
+      10112/damage: '1472+148*x' -> '1029+104*x'
+CHANGED 54   Skill\800130.img\skill\80013002\common\attackInfo
+      10112/damage: '2732+544*x' -> '1912+381*x'
+      1112/damage: '3452+728*x' -> '2415+510*x'
+      112/damage: '3326+608*x' -> '2327+426*x'
+      1212/damage: '2184+484*x' -> '1528+339*x'
+      122/damage: '3452+728*x' -> '2415+510*x'
+      1312/damage: '2486+484*x' -> '1740+339*x'
+CHANGED 54   Skill\800130.img\skill\80013001\common\attackInfo
+      10112/damage: '1822+362*x' -> '1277+253*x'
+      1112/damage: '2304+484*x' -> '1612+339*x'
+      112/damage: '2122+424*x' -> '1485+297*x'
+      1212/damage: '1518+302*x' -> '1064+211*x'
+      122/damage: '2304+484*x' -> '1612+339*x'
+      1312/damage: '1700+302*x' -> '1191+211*x'
+CHANGED 54   Skill\800130.img\skill\80013000\common\attackInfo
+      10112/damage: '2364+424*x' -> '1654+297*x'
+      1112/damage: '2916+604*x' -> '2041+423*x'
+      112/damage: '2672+544*x' -> '1870+381*x'
+      1212/damage: '1946+362*x' -> '1363+253*x'
+      122/damage: '2842+608*x' -> '1988+426*x'
+      1312/damage: '2002+424*x' -> '1401+297*x'
+CHANGED 54   Skill\800129.img\skill\80012999\common\attackInfo
+      10112/damage: '3388+668*x' -> '2370+468*x'
+      1112/damage: '4360+910*x' -> '3052+637*x'
+      112/damage: '4058+788*x' -> '2839+552*x'
+      1212/damage: '2914+544*x' -> '2039+381*x'
+      122/damage: '4486+848*x' -> '3139+594*x'
+      1312/damage: '3084+608*x' -> '2158+426*x'
+CHANGED 54   Skill\800129.img\skill\80012998\common\attackInfo
+      10112/damage: '1822+362*x' -> '1277+253*x'
+      1112/damage: '2304+484*x' -> '1612+339*x'
+      112/damage: '2122+424*x' -> '1485+297*x'
+      1212/damage: '1518+302*x' -> '1064+211*x'
+      122/damage: '2304+484*x' -> '1612+339*x'
+      1312/damage: '1700+302*x' -> '1191+211*x'
+CHANGED 54   Skill\800129.img\skill\80012997\common\attackInfo
+      10112/damage: '2364+424*x' -> '1654+297*x'
+      1112/damage: '2916+604*x' -> '2041+423*x'
+      112/damage: '2672+544*x' -> '1870+381*x'
+      1212/damage: '1946+362*x' -> '1363+253*x'
+      122/damage: '2842+608*x' -> '1988+426*x'
+      1312/damage: '2002+424*x' -> '1401+297*x'
+CHANGED 54   Skill\800129.img\skill\80012996\common\attackInfo
+      10112/damage: '3388+668*x' -> '2370+468*x'
+      1112/damage: '4360+910*x' -> '3052+637*x'
+      112/damage: '4058+788*x' -> '2839+552*x'
+      1212/damage: '2914+544*x' -> '2039+381*x'
+      122/damage: '4486+848*x' -> '3139+594*x'
+      1312/damage: '3084+608*x' -> '2158+426*x'
+CHANGED 378  Skill\800129.img\skill\80012995\common\attackInfo
+      10112/d2: '3388+668*x' -> '2370+468*x'
+      10112/d3: '2364+424*x' -> '1654+297*x'
+      10112/d4: '1822+362*x' -> '1277+253*x'
+      10112/d5: '3388+668*x' -> '2370+468*x'
+      10112/d6: '2364+424*x' -> '1654+297*x'
+      10112/d7: '1822+362*x' -> '1277+253*x'
+CHANGED 54   Skill\800129.img\skill\80012994\common\attackInfo
+      10112/damage: '958+194*x' -> '670+136*x'
+      1112/damage: '1252+252*x' -> '878+176*x'
+      112/damage: '1164+216*x' -> '815+151*x'
+      1212/damage: '826+154*x' -> '578+108*x'
+      122/damage: '1234+252*x' -> '865+176*x'
+      1312/damage: '864+174*x' -> '604+122*x'
+CHANGED 108  Skill\800129.img\skill\80012993\common\attackInfo
+      10112/d2: '958+194*x' -> '670+136*x'
+      10112/damage: '602+138*x' -> '420+97*x'
+      1112/d2: '1252+252*x' -> '878+176*x'
+      1112/damage: '804+174*x' -> '562+122*x'
+      112/d2: '1164+216*x' -> '815+151*x'
+      112/damage: '748+154*x' -> '523+108*x'
+CHANGED 54   Skill\800129.img\skill\80012992\common\attackInfo
+      10112/damage: '2950+150*x' -> '2065+105*x'
+      1112/damage: '3872+198*x' -> '2709+139*x'
+      112/damage: '3496+170*x' -> '2447+119*x'
+      1212/damage: '2464+130*x' -> '1725+91*x'
+      122/damage: '3844+190*x' -> '2691+133*x'
+      1312/damage: '2682+130*x' -> '1877+91*x'
+CHANGED 108  Skill\800129.img\skill\80012991\common\attackInfo
+      10112/d2: '2950+150*x' -> '2065+105*x'
+      10112/damage: '2950+150*x' -> '2065+105*x'
+      1112/d2: '3872+198*x' -> '2709+139*x'
+      1112/damage: '3872+198*x' -> '2709+139*x'
+      112/d2: '3496+170*x' -> '2447+119*x'
+      112/damage: '3496+170*x' -> '2447+119*x'
+CHANGED 54   Skill\800129.img\skill\80012990\common\attackInfo
+      10112/damage: '2184+146*x' -> '1530+102*x'
+      1112/damage: '2844+196*x' -> '1992+137*x'
+      112/damage: '2582+166*x' -> '1808+116*x'
+      1212/damage: '1856+118*x' -> '1297+83*x'
+      122/damage: '2846+186*x' -> '1993+130*x'
+      1312/damage: '1982+128*x' -> '1386+90*x'
+CHANGED 54   Skill\800129.img\skill\80012989\common\attackInfo
+      10112/damage: '2886+146*x' -> '2021+102*x'
+      1112/damage: '3782+194*x' -> '2647+136*x'
+      112/damage: '3418+166*x' -> '2393+116*x'
+      1212/damage: '2412+126*x' -> '1689+88*x'
+      122/damage: '3764+184*x' -> '2634+129*x'
+      1312/damage: '2626+126*x' -> '1839+88*x'
+CHANGED 54   Skill\800129.img\skill\80012988\common\attackInfo
+      10112/damage: '812+160*x' -> '568+112*x'
+      1112/damage: '1046+214*x' -> '732+150*x'
+      112/damage: '962+188*x' -> '672+132*x'
+      1212/damage: '682+134*x' -> '477+94*x'
+      122/damage: '1054+208*x' -> '737+146*x'
+      1312/damage: '736+144*x' -> '515+101*x'
+CHANGED 108  Skill\800129.img\skill\80012987\common\attackInfo
+      10112/d2: '812+160*x' -> '568+112*x'
+      10112/damage: '812+160*x' -> '568+112*x'
+      1112/d2: '1046+214*x' -> '732+150*x'
+      1112/damage: '1046+214*x' -> '732+150*x'
+      112/d2: '962+188*x' -> '672+132*x'
+      112/damage: '962+188*x' -> '672+132*x'
+CHANGED 54   Skill\800129.img\skill\80012986\common\attackInfo
+      10112/damage: '758+152*x' -> '532+106*x'
+      1112/damage: '988+200*x' -> '692+140*x'
+      112/damage: '910+176*x' -> '638+123*x'
+      1212/damage: '630+130*x' -> '441+91*x'
+      122/damage: '986+198*x' -> '689+139*x'
+      1312/damage: '694+136*x' -> '486+95*x'
+CHANGED 54   Skill\800129.img\skill\80012985\common\attackInfo
+      10112/damage: '758+152*x' -> '532+106*x'
+      1112/damage: '988+200*x' -> '692+140*x'
+      112/damage: '910+176*x' -> '638+123*x'
+      1212/damage: '630+130*x' -> '441+91*x'
+      122/damage: '986+198*x' -> '689+139*x'
+      1312/damage: '694+136*x' -> '486+95*x'
+CHANGED 162  Skill\800129.img\skill\80012984\common\attackInfo
+      10112/d2: '758+152*x' -> '532+106*x'
+      10112/d3: '758+152*x' -> '532+106*x'
+      10112/damage: '758+152*x' -> '532+106*x'
+      1112/d2: '988+200*x' -> '692+140*x'
+      1112/d3: '988+200*x' -> '692+140*x'
+      1112/damage: '988+200*x' -> '692+140*x'
+CHANGED 54   Skill\800129.img\skill\80012983\common\attackInfo
+      10112/damage: '2918+148*x' -> '2041+104*x'
+      1112/damage: '3824+196*x' -> '2678+137*x'
+      112/damage: '3476+164*x' -> '2432+115*x'
+      1212/damage: '2424+132*x' -> '1699+92*x'
+      122/damage: '3776+196*x' -> '2644+137*x'
+      1312/damage: '2636+132*x' -> '1847+92*x'
+CHANGED 54   Skill\800129.img\skill\80012982\common\attackInfo
+      10112/damage: '2918+148*x' -> '2041+104*x'
+      1112/damage: '3824+196*x' -> '2678+137*x'
+      112/damage: '3476+164*x' -> '2432+115*x'
+      1212/damage: '2424+132*x' -> '1699+92*x'
+      122/damage: '3776+196*x' -> '2644+137*x'
+      1312/damage: '2636+132*x' -> '1847+92*x'
+CHANGED 162  Skill\800129.img\skill\80012981\common\attackInfo
+      10112/d2: '2918+148*x' -> '2041+104*x'
+      10112/d3: '2918+148*x' -> '2041+104*x'
+      10112/damage: '2918+148*x' -> '2041+104*x'
+      1112/d2: '3824+196*x' -> '2678+137*x'
+      1112/d3: '3824+196*x' -> '2678+137*x'
+      1112/damage: '3824+196*x' -> '2678+137*x'
+CHANGED 54   Skill\800129.img\skill\80012980\common\attackInfo
+      10112/damage: '2190+148*x' -> '1531+104*x'
+      1112/damage: '2876+194*x' -> '2012+136*x'
+      112/damage: '2590+170*x' -> '1813+119*x'
+      1212/damage: '1832+126*x' -> '1283+88*x'
+      122/damage: '2846+190*x' -> '1992+133*x'
+      1312/damage: '1980+132*x' -> '1388+92*x'
+CHANGED 54   Skill\800129.img\skill\80012979\common\attackInfo
+      10112/damage: '1434+144*x' -> '1003+101*x'
+      1112/damage: '1868+192*x' -> '1309+134*x'
+      112/damage: '1700+168*x' -> '1188+118*x'
+      1212/damage: '1208+120*x' -> '846+84*x'
+      122/damage: '1868+184*x' -> '1307+129*x'
+      1312/damage: '1304+128*x' -> '911+90*x'
+CHANGED 54   Skill\800129.img\skill\80012978\common\attackInfo
+      10112/damage: '2338+152*x' -> '1638+106*x'
+      1112/damage: '3026+210*x' -> '2118+147*x'
+      112/damage: '2748+180*x' -> '1924+126*x'
+      1212/damage: '1946+134*x' -> '1361+94*x'
+      122/damage: '3018+200*x' -> '2113+140*x'
+      1312/damage: '2096+142*x' -> '1469+99*x'
+CHANGED 54   Skill\800129.img\skill\80012976\common\attackInfo
+      10112/damage: '6572+264*x' -> '4600+185*x'
+      1112/damage: '8634+346*x' -> '6045+242*x'
+      112/damage: '7718+306*x' -> '5403+214*x'
+      1212/damage: '5502+226*x' -> '3852+158*x'
+      122/damage: '8528+338*x' -> '5968+237*x'
+      1312/damage: '5944+232*x' -> '4163+162*x'
+CHANGED 54   Skill\800129.img\skill\80012975\common\attackInfo
+      10112/damage: '6572+264*x' -> '4600+185*x'
+      1112/damage: '8634+346*x' -> '6045+242*x'
+      112/damage: '7718+306*x' -> '5403+214*x'
+      1212/damage: '5502+226*x' -> '3852+158*x'
+      122/damage: '8528+338*x' -> '5968+237*x'
+      1312/damage: '5944+232*x' -> '4163+162*x'
+CHANGED 162  Skill\800129.img\skill\80012974\common\attackInfo
+      10112/d2: '6572+264*x' -> '4600+185*x'
+      10112/d3: '6572+264*x' -> '4600+185*x'
+      10112/damage: '9862+394*x' -> '6903+276*x'
+      1112/d2: '8634+346*x' -> '6045+242*x'
+      1112/d3: '8634+346*x' -> '6045+242*x'
+      1112/damage: '12938+522*x' -> '9058+365*x'
+CHANGED 54   Skill\800129.img\skill\80012973\common\attackInfo
+      10112/damage: '2186+148*x' -> '1529+104*x'
+      1112/damage: '2860+196*x' -> '2003+137*x'
+      112/damage: '2596+166*x' -> '1818+116*x'
+      1212/damage: '1866+118*x' -> '1304+83*x'
+      122/damage: '2860+186*x' -> '2003+130*x'
+      1312/damage: '1992+128*x' -> '1393+90*x'
+CHANGED 108  Skill\800129.img\skill\80012972\common\attackInfo
+      10112/d2: '2186+148*x' -> '1529+104*x'
+      10112/damage: '2186+148*x' -> '1529+104*x'
+      1112/d2: '2860+196*x' -> '2003+137*x'
+      1112/damage: '2860+196*x' -> '2003+137*x'
+      112/d2: '2596+166*x' -> '1818+116*x'
+      112/damage: '2596+166*x' -> '1818+116*x'
+CHANGED 1    Skill\800132.img\skill\80013288\common
+      time: None -> '2'
+CHANGED 3    Etc\Language\es\Quest.img\QuestData\101242.img\QuestInfo
+      0: '#e#b<La hiperquema máxima>#k#n\r\n\r\n#e[Periodo del evento]#n\r\nnov/11/2026 (mié) 12:00 a.m. -\r\nfeb/09/2027 (mar) 11:59 p.m. UTC\r\n\r\n#e[Detalles del evento]#n\r\n¡Supera tus límites con #eLa hiperquema m
+      1: '#e#b<La hiperquema máxima>#k#n\r\n\r\n#e[Periodo del evento]#n\r\nnov/11/2026 (mié) 12:00 a.m. -\r\nfeb/09/2027 (mar) 11:59 p.m. UTC\r\n\r\n#e[Detalles del evento]#n\r\n¡Supera tus límites con #eLa hiperquema m
+      2: '#e#b<La hiperquema máxima>#k#n\r\n\r\n#e[Periodo del evento]#n\r\nnov/11/2026 (mié) 12:00 a.m. -\r\nfeb/09/2027 (mar) 11:59 p.m. UTC\r\n\r\n#e[Detalles del evento]#n\r\n¡Supera tus límites con #eLa hiperquema m
+CHANGED 1    String\Skill.img\80013257\h
+      : 'Deletes all installed programs upon being obtained.\\nIncreases Final Damage by #x% for each program deleted. (Re-activates upon obtaining it again.)' -> 'Deletes 10 installed programs at random upon being obtai
+CHANGED 1    Etc\GL_QuanahDungeon.img\code\15\desc
+      : "Upon obtaining, deletes all installed programs that you have at the time of obtaining\\nIncreases Final Damage by 5% for each program deleted. (Re-activates upon obtaining it again.)\\n\\nReverts everything to f
+CHANGED 1    Etc\Language\es\UI.img\UIQuanahDungeon.img\quanah\dungeonHUD\fieldEffect\tooltip:main6
+      text: '#cUn rayo# ataca.' -> 'Caen #crayos# que atacan.'
+CHANGED 1    Etc\Language\es\UI.img\UIQuanahDungeon.img\quanah\dungeonHUD\fieldEffect\tooltip:main5
+      text: 'Darkness #climita la visión#.' -> 'La oscuridad #climita la visión#.'
+CHANGED 2    Etc\Language\es\UI.img\StatusBar3.img\OptionMenu\mapleLab\blockUI\categories\3
+      0/tooltip: 'Decide si activar el modo Expanded UI.\\r\\nSolo puede usarse en modo ventana. El tamaño de #cel área expandida puede modificarse# con el #cratón#.\\r\\nNo puede usarse con la resolución máxima.' -> 'De
+      1/1/tooltip: 'Set the color and transparency of the expanded area.\\r\\nThe game must be #crestarted# to apply transparency to the expanded area.' -> 'Configura el color y la transparencia del área expandida.\\r\\n
+CHANGED 1    Etc\Language\es\String.img\Skill.img\80013197\h
+      : 'Probabilidad de activación de [Hologram] Bolt Barrage: #dummyStr% al impactar [Hologram] Chain Lightning\r\n#c[Hologram] Bolt Barrage# - Máx. de enemigos alcanzados: #q, Daño: #damage%, Número de ataques: 3, Ray
+CHANGED 1    Etc\Language\es\String.img\Skill.img\80012994\desc
+      : '#c[Scroll Skill]# Invoca al guardián de Mt. Songyu, un espíritu de tigre gigante. Cada 3 segundos, el tigre emite un rugido poderoso que sacude el cielo, la tierra y a tus enemigos.' -> '#c[Habilidad de Scroll]#
+CHANGED 1    Etc\Language\es\String.img\Skill.img\80012993\desc
+      : '#c[Scroll Skill]# Invoca al guardián de Mt. Songyu, un espíritu de tigre gigante. Cada 3 segundos, el tigre emite un rugido poderoso que sacude el cielo, la tierra y a tus enemigos.' -> '#c[Habilidad de Scroll]#
+CHANGED 1    Etc\Language\es\String.img\Skill.img\63141514\desc
+      : '#c[Execute Skill]#\\nCorta sin piedad frente a ti con dos hojas, sembrando la muerte entre todos los enemigos. Cuando un enemigo es derrotado con [Execute] Phantom Requiem, se restablece el #ctiempo de reutiliza
+CHANGED 1    Etc\Language\es\String.img\Skill.img\63140516\desc
+      : '#c[Execute Skill]#\\nDespliega la hoja oculta de Whispershot para apuñalar a los enemigos que están frente a ti. Se transforma periódicamente en #c[Execute] Phantom Requiem#.' -> '#c[Habilidad de Execute]#\\nDes
+CHANGED 1    Etc\Language\es\String.img\Skill.img\22201505\desc
+      : '#c[Mir Skill]# Mir, con todo su poder, ruge y alza el vuelo. Al manifestar el poder de Onyx Dragon, Dragon Slam se transforma en Dragon Soar.\\nDragon Soar no se ve afectado por el reflejo de ataques.\\n#cLas ha
+CHANGED 1    Etc\Language\es\String.img\Skill.img\22200506\desc
+      : '#c[Fusion Skill]# Evan imbuye a Mir con su magia durante #cDragon Soar# para superar todos los límites. Esta habilidad progresa junto con Dragon Soar. No le afecta el reflejo de ataques.\\n\\cSe activa cuando Ev
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2833959\desc
+      : '¡Otorga una #crecompensa# según probabilidades establecidas! Si la suerte está de tu lado, podrías obtener incluso #calgo increíble#.\r\n\r\n #c* Puede no otorgar recompensa. La caja no se entrega como recompens
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2833958\desc
+      : '¡Otorga una #crecompensa# según probabilidades establecidas! Si la suerte está de tu lado, podrías obtener incluso #calgo genial#.\r\n\r\n #c* Puede no otorgar recompensa. La caja no se entrega como recompensa.#
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2833957\desc
+      : '¡Otorga una #crecompensa# según probabilidades establecidas! Si la suerte está de tu lado, podrías obtener incluso #calgo bueno#.\r\n\r\n #c* Puede no otorgar recompensa. La caja no se entrega como recompensa.#'
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2048933\desc
+      : "Agrega un arma de Zero al conjunto Libae's Supercharged Equipment." -> 'Agrega un arma para Zero al Libae’s Supercharged Equipment Set.'
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2833475\desc
+      : 'Este pase de entrada es necesario para derrotar a ciertos jefes. Tiene un brillo dorado. Una vez usado para desafiar a un jefe, puedes desafiar a ese jefe en la dificultad seleccionada de nuevo durante 1 hora.\r
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2833474\desc
+      : 'Este pase de entrada es necesario para derrotar a ciertos jefes. Tiene un brillo plateado. Una vez usado para desafiar a un jefe, puedes desafiar a ese jefe en la dificultad seleccionada de nuevo durante 1 hora.
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2832345\desc
+      : 'Una caja de armadura imbuida con el #cúnico e inmutable poder del destino.#\\n#cHaz doble clic# para obtener un #csombrero, parte superior, parte inferior o Shoulder Accessory# del conjunto #cEternal#.' -> 'Una 
+CHANGED 1    Etc\Language\es\String.img\Consume.img\2639010\desc_leftalign
+      : '#c- No se puede usar en Challenger Worlds.\\n- No se puede usar con personajes de La hiperquema máxima y El hiperquemador entre Lv. 200 y Lv. 259.\\n- No se puede usar con personajes de Más allá de Burning de Lv
+CHANGED 1    Etc\Language\es\Quest.img\QuestData\4325.img\Say\0\0
+      : 'Fujihawk dice que ahora es tu oportunidad, #h0#! ¡Entra a la habitación, derrota a Gigatoad y rescata al daimio!' -> '¡Fujihawk dice que ahora es tu oportunidad, #h0#! ¡Entra a la habitación, derrota a Gigatoad 
+CHANGED 1    String\Skill.img\80013258\h
+      : 'Final Damage: +#indiePMdR%' -> 'Final Damage: +#pdR%'
+CHANGED 1    Etc\GL_QuanahDungeon.img\code\27\desc
+      : 'Upon defeating monsters, recovers 5% of HP with a 20/40/60% chance\\n\\nIf a toy is an effective weapon...is it really a toy?' -> 'Upon defeating monsters, recovers 5% of HP with a 10/20/30% chance\\n\\nIf a toy
+CHANGED 1    Skill\800132.img\skill\80013279\common\prop
+      : '20*x' -> '10*x'
+CHANGED 3    Mob\9602891.img\attack1\info\range
+      lt/_x: -1200 -> -2400
+      rb/_x: 1200 -> 2400
+      rb/_y: 100 -> 900
+NEW NODE     Mob\QuestCountGroup\9101214.img\info\33
+NEW NODE     Character\Weapon\01254093.img\info\unsyntesizable
+NEW NODE     Character\Weapon\01254093.img\info\undecomposable
+NEW NODE     Character\Weapon\01254093.img\info\exceptToadsHammer
+NEW NODE     Character\Weapon\01254093.img\info\noDrop
+NEW NODE     Character\Weapon\01254093.img\info\notExtend
+NEW NODE     Character\Android\01672102.img\info\undecomposable
+NEW NODE     Character\Ring\01113370.img\info\undecomposable
+NEW NODE     Character\Accessory\01012941.img\info\undecomposable
+NEW NODE     Character\Accessory\01022399.img\info\undecomposable
+NEW NODE     Character\Accessory\01032374.img\info\undecomposable
+NEW NODE     Character\Accessory\01122459.img\info\undecomposable
+NEW NODE     Character\Accessory\01132339.img\info\undecomposable
+NEW NODE     Character\Accessory\01162088.img\info\undecomposable
+NEW NODE     Character\Accessory\01162089.img\info\undecomposable
+NEW NODE     Character\Accessory\01162090.img\info\undecomposable
+NEW NODE     Character\Accessory\01162091.img\info\undecomposable
+NEW NODE     Character\Accessory\01182310.img\info\undecomposable
+NEW NODE     Character\Accessory\01190582.img\info\undecomposable
+NEW NODE     Character\Accessory\01190583.img\info\undecomposable
+NEW NODE     Character\Accessory\01190584.img\info\undecomposable
+NEW NODE     Character\Accessory\01190585.img\info\undecomposable
+NEW NODE     Character\Accessory\01190586.img\info\undecomposable
+CHANGED 1    Etc\GL_QuanahDungeon.img\code\12\desc
+      : "Immediately obtain 50 Bytes upon pick up.\\n\\nA misplaced digital archive. Bereft of its owner, but not of its owner's funds.\\n\\n보유 시, 더이상 출현하지 않는다." -> "Immediately obtain 50 Bytes upon pick up.\\n\\nA mispl
+CHANGED 7    Skill\800132.img\skill\80013280
+      icon/_hash: None -> '6bcab54fde990b0cb87eb0e802412544cacd8c91e7046fd35734c4a1649be485'
+      icon/_outlink: 'Skill/_Canvas/800132.img/skill/80013280/icon' -> None
+      iconDisabled/_inlink: None -> 'Skill\\800132.img\\skill\\80013280/icon'
+      iconDisabled/_outlink: 'Skill/_Canvas/800132.img/skill/80013280/icon' -> None
+      iconMouseOver/_inlink: None -> 'Skill\\800132.img\\skill\\80013280/icon'
+      iconMouseOver/_outlink: 'Skill/_Canvas/800132.img/skill/80013280/icon' -> None
+NEW IMG      UI\UIWindowGL.img\DimensionSkillMain\backgrnd
+CHANGED 1    String\Skill.img\80013033\h
+      : 'Duration: #time sec. Periodically creates #s netherworld passages. The passages remain for #v sec, and up to #u can exist on the map.\\n#cNetherworld Lightning#: Max Enemies Hit: #w, Damage: #d2%, Number of Atta
+CHANGED 1    String\Skill.img\80013032\h
+      : 'By collecting power, periodically attack up to #mobCount enemies, for #damage% damage, #attackCount time(s)\\nThe strike will activate #s shocks, attacking #w enemies, for #d2% damage, #y time(s) per shock.\\nCo
+CHANGED 1    String\Skill.img\80013031\h
+      : 'By collecting power, periodically attack up to #mobCount enemies, for #damage% damage, #attackCount time(s)\\nThe strike will activate #s shocks, attacking #w enemies, for #d2% damage, #y time(s) per shock.\\nCo
+CHANGED 1    String\Skill.img\80013030\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013029\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013028\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013027\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013026\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013025\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013024\h
+      : 'Can attack for up to #time sec. Attack by periodically throwing multiple cards forward. Damage: #damage%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount.\\nWhen finished, draws a card to buff all pa
+CHANGED 1    String\Skill.img\80013023\h
+      : 'Max Duration: #t sec, Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount\\nWhen this skill lands, it fires an additional explosion that can attack up to #dummyStr enemies with 
+CHANGED 1    String\Skill.img\80013022\h
+      : 'Max Duration: #t sec, Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount\\nWhen this skill lands, it fires an additional explosion that can attack up to #dummyStr enemies with 
+CHANGED 1    String\Skill.img\80013021\h
+      : 'Duration: #time sec. Periodically creates #s netherworld passages. The passages remain for #v sec, and up to #u can exist on the map.\\n#cNetherworld Lightning#: Max Enemies Hit: #w, Damage: #d2%, Number of Atta
+CHANGED 1    String\Skill.img\80013020\h
+      : 'Duration: #time sec. Periodically creates #s netherworld passages. The passages remain for #v sec, and up to #u can exist on the map.\\n#cNetherworld Lightning#: Max Enemies Hit: #w, Damage: #d2%, Number of Atta
+CHANGED 1    String\Skill.img\80013019\h
+      : 'Duration: #time sec. Periodically creates #s netherworld passages. The passages remain for #v sec, and up to #u can exist on the map.\\n#cNetherworld Lightning#: Max Enemies Hit: #w, Damage: #d2%, Number of Atta
+CHANGED 1    String\Skill.img\80013018\h
+      : 'Duration: #u sec. Periodically deals #damage% damage #attackCount times. Max Enemies Hit: #mobCount.\\nCooldown: 240 sec' -> 'Duration: #u sec. Periodically deals #damage% damage #attackCount times. Max Enemies 
+CHANGED 1    String\Skill.img\80013017\h
+      : 'The Beast strikes #s times in all. Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount\\nCooldown: 240 sec' -> 'The Beast strikes #s times in all. Max Enemies Hit: #mobCount, Damage: #d
+CHANGED 1    String\Skill.img\80013016\h
+      : 'Duration: #time sec. Creates giant chains that travel along an arbitrary path inflicting #d2% damage #w times to up to #x enemies.\\n#cChain Cooldown: 0.6 sec#\\nCooldown: 240 sec' -> 'Duration: #time sec. Creat
+CHANGED 1    String\Skill.img\80013015\h
+      : 'Duration: #time sec. Creates giant chains that travel along an arbitrary path inflicting #d2% damage #w times to up to #x enemies.\\n#cChain Cooldown: 0.6 sec#\\nCooldown: 240 sec' -> 'Duration: #time sec. Creat
+CHANGED 1    String\Skill.img\80013014\h
+      : 'Duration: #s sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount, Max Attacks: #u. The effect ends immediately once all attacks have been made.\\nCooldown: 240 sec' -> 
+CHANGED 1    String\Skill.img\80013013\h
+      : 'Duration: #y sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Continuous Attacks: #attackCount\\nCooldown: 240 sec' -> 'Duration: #y sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Conti
+CHANGED 1    String\Skill.img\80013012\h
+      : 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount\\nUpon disappearing, attacks again to deal #selfDestruction% damage #w times. Max Enemies Hit: #z.\\nCooldown: 2
+CHANGED 1    String\Skill.img\80013011\h
+      : '[Dragon Burst]\\nMax Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount, Max Attacks: #y. The effect ends immediately once all attacks have been made.\\n\\n[Fatal Blitz]\\nDura
+CHANGED 1    String\Skill.img\80013010\h
+      : '[Dragon Burst]\\nMax Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount, Max Attacks: #y. The effect ends immediately once all attacks have been made.\\n\\n[Fatal Blitz]\\nDura
+CHANGED 1    String\Skill.img\80013009\h
+      : '[Dragon Burst]\\nMax Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount, Max Attacks: #y. The effect ends immediately once all attacks have been made.\\n\\n[Fatal Blitz]\\nDura
+CHANGED 1    String\Skill.img\80013008\h
+      : 'Land spirits appear in the order of Mountain, River, Wind, and Sunlight, shocking enemies with #damage% damage #x time(s). Number of Attacks: #attackCount, Max Enemies Hit: #mobCount. Afterwards, explodes to dea
+CHANGED 1    String\Skill.img\80013007\h
+      : 'Land spirits appear in the order of Mountain, River, Wind, and Sunlight, shocking enemies with #damage% damage #x time(s). Number of Attacks: #attackCount, Max Enemies Hit: #mobCount. Afterwards, explodes to dea
+CHANGED 1    String\Skill.img\80013006\h
+      : 'Land spirits appear in the order of Mountain, River, Wind, and Sunlight, shocking enemies with #damage% damage #x time(s). Number of Attacks: #attackCount, Max Enemies Hit: #mobCount. Afterwards, explodes to dea
+CHANGED 1    String\Skill.img\80013005\h
+      : 'Land spirits appear in the order of Mountain, River, Wind, and Sunlight, shocking enemies with #damage% damage #x time(s). Number of Attacks: #attackCount, Max Enemies Hit: #mobCount. Afterwards, explodes to dea
+CHANGED 1    String\Skill.img\80013004\h
+      : 'Land spirits appear in the order of Mountain, River, Wind, and Sunlight, shocking enemies with #damage% damage #x time(s). Number of Attacks: #attackCount, Max Enemies Hit: #mobCount. Afterwards, explodes to dea
+CHANGED 1    String\Skill.img\80013003\h
+      : 'Land spirits appear in the order of Mountain, River, Wind, and Sunlight, shocking enemies with #damage% damage #x time(s). Number of Attacks: #attackCount, Max Enemies Hit: #mobCount. Afterwards, explodes to dea
+CHANGED 1    String\Skill.img\80013002\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80013001\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80013000\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80012999\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80012998\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80012997\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80012996\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80012995\h
+      : 'Max Enemies Hit: #mobCount\\n#c[Beta Link]#\\n1st Hit: Deals #d2% #q2 times\\n2nd Hit: Deals #d3% damage #v2 times\\n3rd Hit: Deals #d4% damage #w2 times\\n#c[Alpha Link]#\\n1st Hit: Deals #d5% damage #y times\\
+CHANGED 1    String\Skill.img\80012994\h
+      : 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount\\nInstead of using a normal attack, every 3 seconds a roar will activate to deal #d2% damage #z times.\\nAll att
+CHANGED 1    String\Skill.img\80012993\h
+      : 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount\\nInstead of using a normal attack, every 3 seconds a roar will activate to deal #d2% damage #z times.\\nAll att
+CHANGED 1    String\Skill.img\80012992\h
+      : 'Duration: #time sec. Landing an attacking skill during the duration makes arrows appear that attack up to #mobCount enemies to deal #damage% #attackCount times.\\r\\nCan be activated up to 50 times. Excludes cer
+CHANGED 1    String\Skill.img\80012991\h
+      : 'Duration: #time sec. Landing an attacking skill during the duration makes arrows appear that attack up to #mobCount enemies to deal #damage% #attackCount times.\\r\\nCan be activated up to 50 times. Excludes cer
+CHANGED 1    String\Skill.img\80012990\h
+      : 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Continuous Attacks:#attackCount, Max Attacks: #s6\\nCooldown: 240 sec' -> 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #d
+CHANGED 1    String\Skill.img\80012989\h
+      : 'Duration: #w sec, Max Enemies Hit: #mobCount, Damage: #damage% Number of Consecutive Attacks: #attackCount\\nCooldown: 240 sec' -> 'Duration: #w sec, Max Enemies Hit: #mobCount, Damage: #damage% Number of Consec
+CHANGED 1    String\Skill.img\80012988\h
+      : 'Duration: #time sec. Using an attacking skill during the duration throws throwing stars in 4 directions at once that attack up to #dummyStr2 enemies for #damage% damage.\\r\\nCan be activated up to 25 times. Exc
+CHANGED 1    String\Skill.img\80012987\h
+      : 'Duration: #time sec. Using an attacking skill during the duration throws throwing stars in 4 directions at once that attack up to #dummyStr2 enemies for #damage% damage.\\r\\nCan be activated up to 25 times. Exc
+CHANGED 1    String\Skill.img\80012986\h
+      : 'Consumes wind energy to summon gusts for #s sec.\\nMax Enemies Hit: #q, Gust Damage: #d3%, Number of Attacks: 2 per gust summoned.\\nCooldown: 240 sec' -> 'Consumes wind energy to summon gusts for #s sec.\\nMax 
+CHANGED 1    String\Skill.img\80012985\h
+      : 'Consumes wind energy to summon gusts for #s sec.\\nMax Enemies Hit: #q, Gust Damage: #d3%, Number of Attacks: 2 per gust summoned.\\nCooldown: 240 sec' -> 'Consumes wind energy to summon gusts for #s sec.\\nMax 
+CHANGED 1    String\Skill.img\80012984\h
+      : 'Consumes wind energy to summon gusts for #s sec.\\nMax Enemies Hit: #q, Gust Damage: #d3%, Number of Attacks: 2 per gust summoned.\\nCooldown: 240 sec' -> 'Consumes wind energy to summon gusts for #s sec.\\nMax 
+CHANGED 1    String\Skill.img\80012983\h
+      : 'Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #x\\nCooldown: 240 sec' -> 'Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #x\\nCo
+CHANGED 1    String\Skill.img\80012982\h
+      : 'Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #x\\nCooldown: 240 sec' -> 'Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #x\\nCo
+CHANGED 1    String\Skill.img\80012981\h
+      : 'Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #x\\nCooldown: 240 sec' -> 'Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount, Slashes: #x\\nCo
+CHANGED 1    String\Skill.img\80012980\h
+      : 'Invincible during casting and disarmament.\\nCreates #bulletCount aether swords that attacks #attackCount times with #damage% damage. Duration: #y sec.\\nCooldown: 240 sec' -> 'Invincible during casting and disa
+CHANGED 1    String\Skill.img\80012979\h
+      : 'Periodically fire a giant rocket. Max Enemies Hit: #mobCount, Damage: #damage%, Number of Attacks: #attackCount\\nOnly up to #w hits can occur against a single enemy.\\nYou can prepare and use up to 2 rockets at
+CHANGED 1    String\Skill.img\80012978\h
+      : 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Continuous Attacks: #attackCount\\nCooldown: 240 sec' -> 'Duration: #time sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of
+CHANGED 1    String\Skill.img\80012977\h
+      : 'Install 3 spotlights that shine on you #time sec.\\nWhile you are within the spotlight, you gain Status Resistance: +#w, Final Damage: +#s%\\nEach spotlight deals #damage% damage #attackCount times against up to
+CHANGED 1    String\Skill.img\80012976\h
+      : 'Install 3 spotlights that shine on you #time sec.\\nWhile you are within the spotlight, you gain Status Resistance: +#w, Final Damage: +#s%\\nEach spotlight deals #damage% damage #attackCount times against up to
+CHANGED 1    String\Skill.img\80012975\h
+      : 'Install 3 spotlights that shine on you #time sec.\\nWhile you are within the spotlight, you gain Status Resistance: +#w, Final Damage: +#s%\\nEach spotlight deals #damage% damage #attackCount times against up to
+CHANGED 1    String\Skill.img\80012974\h
+      : 'Install 3 spotlights that shine on you #time sec.\\nWhile you are within the spotlight, you gain Status Resistance: +#w, Final Damage: +#s%\\nEach spotlight deals #damage% damage #attackCount times against up to
+CHANGED 1    String\Skill.img\80012973\h
+      : 'Duration: #t sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount, Max Attack Count: #u. When the max attack count is reached, attacks #dummyStr3 times to deal #d2% dama
+CHANGED 1    String\Skill.img\80012972\h
+      : 'Duration: #t sec, Max Enemies Hit: #mobCount, Damage: #damage%, Number of Consecutive Attacks: #attackCount, Max Attack Count: #u. When the max attack count is reached, attacks #dummyStr3 times to deal #d2% dama
+CHANGED 1    String\Skill.img\80012971\h
+      : 'Prevents HP from dropping below 1 for #time seconds.\\nCooldown: 240 sec' -> 'Prevents HP from dropping below 1 for #time seconds.\\nCooldown: 180 sec'
+CHANGED 1    String\Skill.img\80012970\h
+      : 'Restores #x% of Max HP upon attack for #time seconds.\\nCooldown: 240 sec' -> 'Restores #x% of Max HP upon attack for #time seconds.\\nCooldown: 180 sec'
+CHANGED 1    String\Skill.img\80012969\h
+      : 'Instantly recover #x% of Max HP.\\nCooldown: 240 sec' -> 'Instantly recover #x% of Max HP.\\nCooldown: 180 sec'
+CHANGED 2    Etc\GMSSeasonalWorldInfo.img\Item
+      261: None -> 2431835
+      262: None -> 2431850
+CHANGED 1    String\StringTable.img\SID_CASHSHOP_PURCHASE_ASK_EXPIRE_GENESISPASS
+      : 'This item has an effect applied\\nuntil 02/09/2027 23:59.\\n Would you still like to purchase the item?' -> 'This item has an effect applied\\nuntil 02/16/2027 23:59.\\n Would you still like to purchase the item
+CHANGED 1    String\Skill.img\80003909\desc
+      : "Channels the Adversary's power through the Genesis Pass. Activates upon a boss challenge that can extract Traces of Darkness.\\n\\n#cAttack Power & Magic ATT +20#\\n#cAll Stats +20#\\n#cBoss Damage +10%#\\n#cIgn
+CHANGED 1    String\Cash.img\5681478\desc_leftalign
+      : '#c* Pass benefits apply until 02/09/2027, regardless of purchase date.\\n* If you have already defeated weekly/monthly bosses during the week/month the Genesis Pass applies, the Trace of Darkness Coupon will be 
+CHANGED 1    Skill\800039.img\skill\80003909\common
+      indieArc: None -> '150'
+CHANGED 5    Item\Cash\0568.img\05681478\info
+      endUseDate: '202702092359' -> '202702162359'
+      icon/_hash: None -> 'b23ce4a0304ece940e477beb5d4951aaeb4568e2db1912e9fadbf0abc53304dd'
+      icon/_outlink: 'Item/Cash/_Canvas/0568.img/05681478/info/icon' -> None
+      iconRaw/_hash: None -> 'b81f2e3e6249845f947a4bfc7df9648c95cff7ea93a6eeb7880ed1af77bafc19'
+      iconRaw/_outlink: 'Item/Cash/_Canvas/0568.img/05681478/info/iconRaw' -> None
+NEW IMG      UI\UIWindowEvent2.img\GenesisPass\backgrnd
+NEW IMG      UI\StarforceRestoration.img\bigPopup\button:change\id
+CHANGED 2    Map\WorldMap\WorldMap380.img\BaseImg\0
+      _hash: None -> '37e2dff0eae516e65d44120c15653a5b0b552cec3c5938221737ce7ee8900693'
+      _outlink: 'Map/WorldMap/_Canvas/WorldMap380.img/BaseImg/0' -> None
+NEW NODE     Quest\QuestData\33565.img\Check\0\job\287
+NEW NODE     Quest\QuestData\33565.img\Check\0\job\286
+NEW NODE     Quest\QuestData\33565.img\Check\0\job\285
+NEW NODE     Quest\QuestData\33565.img\Check\0\job\284
+NEW NODE     Quest\QuestData\33565.img\Check\0\job\283
+NEW NODE     Quest\QuestData\33565.img\Check\0\job\282
+CHANGED 1    String\StringTable.img\SID_SPECIALWORLD_DUNGEONKEY_TOOLTIP
+      : 'Configure which keys you wish to set for the consumable skill slot before entering.\r\n\\r\\nTo configure, press the Settings button on the bottom left of the entry UI.' -> 'Configure which keys you wish to set 
+CHANGED 1    String\Skill.img\80013287\h
+      : 'Increases Exclusive Potion Recovery to #x%.' -> 'Increases Exclusive Potion Recovery to #90%.'
+CHANGED 1    String\Skill.img\80013285\h
+      : 'Exclusive Potion Recovery: #x%\\nDamage Taken: +#z%' -> 'Exclusive Potion Recovery: +#x%\\nDamage Taken: +#z%'
+CHANGED 1    String\Skill.img\80013272\desc
+      : '#c[Level 1]# Retransmits electronic signals through alternative routes. Useful for clandestine access.' -> '#c[Level 2]# Retransmits electronic signals through alternative routes. Useful for clandestine access.'
+NEW IMG      UI\UIEquip.img\Deco\EffectSetting\backgrnd
+CHANGED 1    String\StringTable.img\SID_CUSTOM_ILLUST_RETRY_BASIC
+      : "If you request another commission, it will show your character's current appearance\\nand not the appearance you had at the time of the previous commission request.\\nRequest the commission again?\\n(Commission 
+NEW NODE     Character\Accessory\01012941.img\info\exceptTransmission
+NEW NODE     Character\Accessory\01022399.img\info\exceptTransmission
+NEW NODE     Character\Accessory\01032374.img\info\exceptTransmission
+NEW NODE     Character\Ring\01113370.img\info\exceptTransmission
+NEW NODE     Character\Accessory\01122459.img\info\exceptTransmission
+NEW NODE     Character\Accessory\01132339.img\info\exceptTransmission
+NEW NODE     Character\Accessory\01182310.img\info\exceptTransmission
+NEW NODE     Character\Android\01672102.img\info\exceptTransmission
+CHANGED 1    Item\Consume\0283.img\02833562\info\slotMax
+      : 100 -> 9999
+CHANGED 1    Item\Consume\0283.img\02833794\info\slotMax
+      : 100 -> 9999
+CHANGED 1    Item\Consume\0283.img\02833835\info\slotMax
+      : 100 -> 9999
+CHANGED 1    Mob\9602786.img\info\exp
+      : 1956173 -> 2543025
+CHANGED 1    Mob\9602787.img\info\exp
+      : 2934260 -> 3814538
+CHANGED 1    Mob\9602788.img\info\exp
+      : 3843221 -> 4996187
+CHANGED 1    Mob\9602789.img\info\exp
+      : 7463112 -> 8582579
+CHANGED 1    Mob\9602790.img\info\exp
+      : 9703481 -> 11159003
+CHANGED 1    Mob\9602791.img\info\exp
+      : 11194653 -> 12873851
+CHANGED 1    Mob\9602792.img\info\exp
+      : 13565530 -> 14922083
+CHANGED 1    Mob\9602793.img\info\exp
+      : 15893943 -> 17483337
+CHANGED 1    Mob\9602794.img\info\exp
+      : 17839533 -> 19623486
+CHANGED 1    Mob\9602789.img\info\maxHP
+      : 152139797280 -> 182567756736
+CHANGED 1    Mob\9602790.img\info\maxHP
+      : 225136393520 -> 270163672224
+CHANGED 1    Mob\9602791.img\info\maxHP
+      : 308439553720 -> 370127464464
+CHANGED 1    Mob\9602792.img\info\maxHP
+      : 521553497200 -> 678019546360
+CHANGED 1    Mob\9602793.img\info\maxHP
+      : 678019546360 -> 881425410268
+CHANGED 1    Mob\9602794.img\info\maxHP
+      : 825863229030 -> 1073622197739
+NEW NODE     Mob\9602789.img\info\fixedBodyAttackDamageR
+NEW NODE     Mob\9602789.img\info\attack\0\fixDamR
+NEW NODE     Mob\9602790.img\info\fixedBodyAttackDamageR
+NEW NODE     Mob\9602790.img\info\attack\0\fixDamR
+NEW NODE     Mob\9602791.img\info\fixedBodyAttackDamageR
+NEW NODE     Mob\9602791.img\info\attack\0\fixDamR
+NEW NODE     Mob\9602792.img\info\fixedBodyAttackDamageR
+NEW NODE     Mob\9602792.img\info\attack\0\fixDamR
+NEW NODE     Mob\9602793.img\info\fixedBodyAttackDamageR
+NEW NODE     Mob\9602793.img\info\attack\0\fixDamR
+NEW NODE     Mob\9602794.img\info\fixedBodyAttackDamageR
+NEW NODE     Mob\9602794.img\info\attack\0\fixDamR
+CHANGED 2    Item\Consume\0283.img\02830102\info\icon
+      _hash: None -> 'bebc85b9c61eff3572ad31e3653670853f19cd9b822e489fd8139871cb603e0f'
+      _outlink: 'Item/Consume/_Canvas/0243.img/02431946/info/icon' -> None
+CHANGED 2    Item\Consume\0283.img\02830102\info\iconRaw
+      _hash: None -> 'b55a7a7220dfa547e7818597a68fe7f8078660ec6d9704353d452d67f63deb93'
+      _outlink: 'Item/Consume/_Canvas/0243.img/02431946/info/iconRaw' -> None
+NEW IMG      -Item\Consume\0283.img\02830103\info\accountSharable
+NEW IMG      -Item\Consume\0283.img\02830103\info\price
+NEW IMG      UI\UIWindowEvent5.img\2606UltimaStory\enterUI\base
+CHANGED 1    Quest\QuestData\505355.img\Check\0\end
+      : '202702092359' -> '202602092359'
+CHANGED 1    Quest\QuestData\505355.img\Check\0\end_t
+      : '202702092359' -> '202602092359'
