@@ -14,6 +14,7 @@ JSON dumps of MapleStory client data files (`Data/*.wz` and `Data/Packs/*.ms`), 
 | `classic/1.1.0.0-20261108` | MapleStory Classic World | 1.1.0.0 | 2026-11-08 |
 | `classic/1.1.0.0-20261118` | MapleStory Classic World | 1.1.0.0 (after the 2026-11-18 patch; exe version unchanged) | 2026-11-18 |
 | `classic/1.1.0.0-20261124` | MapleStory Classic World | 1.1.0.0 (after the 2026-11-24 minipatch; exe version unchanged) | 2026-11-24 |
+| `classic/1.1.0.0-20261209` | MapleStory Classic World | 1.1.0.0 (after the 2026-12-09 patch; exe version unchanged) | 2026-12-09 |
 | `gms/v272-20261121` | Global MapleStory | 8.272.3.0 (v272) | 2026-11-21 |
 | `gms/v272-20261207` | Global MapleStory | 8.272.4.0 (after the 2026-12-03 patch; `Data/` unchanged, changes are in the new hotfix file, see below) | 2026-12-07 |
 
