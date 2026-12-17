@@ -17,6 +17,7 @@ JSON dumps of MapleStory client data files (`Data/*.wz` and `Data/Packs/*.ms`), 
 | `classic/1.1.0.0-20261209` | MapleStory Classic World | 1.1.0.0 (after the 2026-12-09 patch; exe version unchanged) | 2026-12-09 |
 | `gms/v272-20261121` | Global MapleStory | 8.272.3.0 (v272) | 2026-11-21 |
 | `gms/v272-20261207` | Global MapleStory | 8.272.4.0 (after the 2026-12-03 patch; `Data/` unchanged, changes are in the new hotfix file, see below) | 2026-12-07 |
+| `gms/v273-20261217` | Global MapleStory | v273 (WZ version 273, after the 2026-12-17 update; `changes_vs_v272-20261207.txt` lists new, changed and removed images; the hotfix `Data.wz` was not updated, so it is not repeated here) | 2026-12-17 |
 
 Each version folder has a `dump_log.txt` listing every source file, its WZ version and how many images were read.
 
@@ -36,9 +37,9 @@ over the base data. `gms/v272-20261207/_hotfix/Data.wz.json` is that file (268 p
 
 ## Known gaps
 
-`gms/v272-20261121` and `gms/v272-20261207`: 5 images failed to parse (string blocks of an unknown type):
+`gms/v272-20261121`, `gms/v272-20261207` and `gms/v273-20261217`: 5 images failed to parse (string blocks of an unknown type):
 `Mob/BossPattern/BalanceSettings/BalanceSettings_BossBellona.img`, `BalanceSettings_BossMaerin.img`,
-`Mob/BossPattern/PatternPreset.img`, `Skill/Recipe_9200.img`, `Skill/Recipe_9201.img`.
+`Mob/BossPattern/PatternPreset.img`, `Skill/Recipe_9200.img`, `Skill/Recipe_9201.img`. `Etc/Script/Script_000.wz` (no known WZ version) is not dumped in any GMS folder.
 
 ## Notice
 
