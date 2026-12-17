@@ -15,6 +15,7 @@ JSON dumps of MapleStory client data files (`Data/*.wz` and `Data/Packs/*.ms`), 
 | `classic/1.1.0.0-20261118` | MapleStory Classic World | 1.1.0.0 (after the 2026-11-18 patch; exe version unchanged) | 2026-11-18 |
 | `classic/1.1.0.0-20261124` | MapleStory Classic World | 1.1.0.0 (after the 2026-11-24 minipatch; exe version unchanged) | 2026-11-24 |
 | `classic/1.1.0.0-20261209` | MapleStory Classic World | 1.1.0.0 (after the 2026-12-09 patch; exe version unchanged) | 2026-12-09 |
+| `classic/1.1.0.0-20261217` | MapleStory Classic World | 1.1.0.0 (after the 2026-12-17 patch; exe version unchanged; `changes_vs_1.1.0.0-20261209.txt` lists what changed: spawns on training maps, one new map) | 2026-12-17 |
 | `gms/v272-20261121` | Global MapleStory | 8.272.3.0 (v272) | 2026-11-21 |
 | `gms/v272-20261207` | Global MapleStory | 8.272.4.0 (after the 2026-12-03 patch; `Data/` unchanged, changes are in the new hotfix file, see below) | 2026-12-07 |
 | `gms/v273-20261217` | Global MapleStory | v273 (WZ version 273, after the 2026-12-17 update; `changes_vs_v272-20261207.txt` lists new, changed and removed images; the hotfix `Data.wz` was not updated, so it is not repeated here) | 2026-12-17 |

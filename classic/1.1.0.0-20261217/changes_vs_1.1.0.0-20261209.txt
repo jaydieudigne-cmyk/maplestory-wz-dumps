@@ -1,0 +1,42 @@
+5652 imgs before, 5653 after: 1 new, 35 changed, 0 removed
+
+NEW by folder: Map 1
+CHANGED by folder: Etc 1, Map 24, Mob 4, Quest 5, String 1
+REMOVED by folder: 
+
+NEW Map/Map/Map0/080004900.img.json
+CHANGED Etc/Curse.img.json
+CHANGED Map/Map/FieldGenerator.img.json
+CHANGED Map/Map/Map0/010001101.img.json
+CHANGED Map/Map/Map0/010003064.img.json
+CHANGED Map/Map/Map0/010003067.img.json
+CHANGED Map/Map/Map0/010003093.img.json
+CHANGED Map/Map/Map0/010003094.img.json
+CHANGED Map/Map/Map0/010003096.img.json
+CHANGED Map/Map/Map0/010003097.img.json
+CHANGED Map/Map/Map0/010004102.img.json
+CHANGED Map/Map/Map0/010004137.img.json
+CHANGED Map/Map/Map0/010004138.img.json
+CHANGED Map/Map/Map0/010005090.img.json
+CHANGED Map/Map/Map0/010005091.img.json
+CHANGED Map/Map/Map0/010005101.img.json
+CHANGED Map/Map/Map0/010005102.img.json
+CHANGED Map/Map/Map0/010005103.img.json
+CHANGED Map/Map/Map0/010005104.img.json
+CHANGED Map/Map/Map0/010006161.img.json
+CHANGED Map/Map/Map0/010006162.img.json
+CHANGED Map/Map/Map0/010007021.img.json
+CHANGED Map/Map/Map0/010007041.img.json
+CHANGED Map/Map/Map0/080004100.img.json
+CHANGED Map/Map/Map0/080004400.img.json
+CHANGED Map/Map/Map0/080004800.img.json
+CHANGED Mob/0800035.img.json
+CHANGED Mob/0800036.img.json
+CHANGED Mob/0800037.img.json
+CHANGED Mob/0900003.img.json
+CHANGED Quest/QuestData/10219.img.json
+CHANGED Quest/QuestData/10220.img.json
+CHANGED Quest/QuestData/10221.img.json
+CHANGED Quest/QuestData/10222.img.json
+CHANGED Quest/QuestData/10223.img.json
+CHANGED String/Map.img.json
